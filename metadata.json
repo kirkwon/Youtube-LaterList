@@ -1,0 +1,5 @@
+{
+  "name": "AI YouTube Playlist Organizer",
+  "description": "An interactive web app to automatically group YouTube playlist videos by topic using AI. Users can paste their playlist data, get AI-suggested categories, manually re-organize videos with drag-and-drop, sort by duration, and export the final organization to a CSV file.",
+  "requestFramePermissions": []
+}
